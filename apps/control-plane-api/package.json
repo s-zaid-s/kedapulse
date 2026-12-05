@@ -1,0 +1,15 @@
+{
+  "name": "@kedapulse/control-plane-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@kedapulse/core": "*",
+    "@kedapulse/ports": "*",
+    "@kedapulse/client": "*"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "node --experimental-strip-types src/server.ts"
+  }
+}

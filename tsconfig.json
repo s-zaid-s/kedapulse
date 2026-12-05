@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/ports" },
+    { "path": "packages/scaler-engine" },
+    { "path": "packages/reconcile-engine" },
+    { "path": "packages/cluster-sim" },
+    { "path": "packages/storage-offline" },
+    { "path": "packages/control-plane" },
+    { "path": "packages/client" },
+    { "path": "apps/control-plane-api" },
+    { "path": "apps/cluster-chaos" }
+  ]
+}

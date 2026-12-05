@@ -1,0 +1,18 @@
+{
+  "name": "@kedapulse/cluster-chaos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@kedapulse/core": "*",
+    "@kedapulse/ports": "*",
+    "@kedapulse/reconcile-engine": "*",
+    "@kedapulse/cluster-sim": "*",
+    "@kedapulse/storage-offline": "*",
+    "@kedapulse/client": "*"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node --experimental-strip-types src/chaos-runner.ts"
+  }
+}

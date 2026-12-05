@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "rootDir": "src", "outDir": "dist" },
+  "references": [
+    { "path": "../../packages/core" },
+    { "path": "../../packages/ports" },
+    { "path": "../../packages/reconcile-engine" },
+    { "path": "../../packages/cluster-sim" },
+    { "path": "../../packages/storage-offline" },
+    { "path": "../../packages/client" }
+  ],
+  "include": ["src"]
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "rootDir": "src", "outDir": "dist" },
+  "references": [
+    { "path": "../core" },
+    { "path": "../ports" },
+    { "path": "../scaler-engine" },
+    { "path": "../reconcile-engine" },
+    { "path": "../cluster-sim" }
+  ],
+  "include": ["src"]
+}

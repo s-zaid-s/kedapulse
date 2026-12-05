@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "rootDir": "src", "outDir": "dist" },
+  "references": [
+    { "path": "../core" },
+    { "path": "../ports" },
+    { "path": "../scaler-engine" },
+    { "path": "../reconcile-engine" },
+    { "path": "../storage-offline" },
+    { "path": "../control-plane" }
+  ],
+  "include": ["src"]
+}
